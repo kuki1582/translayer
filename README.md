@@ -10,9 +10,10 @@
 
 フローティングボタンを押すと、表示中の画面の文字を翻訳し、吹き出しや見出しの位置にそのまま重ねて表示する(デモの漫画は、このために用意したもの)。
 
-## 文字が多い場合の表示
+## 文字が多い場合の表示(Twitterの文章)
 
-<img width="300" height="600" alt="スクリーンショット 2026-12-02 20 52 48" src="https://github.com/user-attachments/assets/26914144-a95a-45cb-87b5-71142543ed5d" />
+<img width="300" height="700" alt="スクリーンショット 2026-12-02 21 50 55" src="https://github.com/user-attachments/assets/3a787953-f745-4acf-a5a4-c9f4b61bf7f9" />
+
 
 ## 主な機能
 
